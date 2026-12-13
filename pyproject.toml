@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-super-res"
+version = "0.1.0"
+description = "Cross-platform ComfyUI Super Resolution node that auto-detects NVIDIA RTX (nvidia-vfx) vs AMD ROCm / Spandrel."
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Just-a-Star616/comfyui-super-res"
+
+[tool.comfy]
+DisplayName = "Super Resolution (Auto RTX / ROCm)"

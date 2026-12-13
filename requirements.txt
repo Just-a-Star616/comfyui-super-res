@@ -1,0 +1,3 @@
+# Core dependencies (torch, spandrel, typing_extensions) are already included with ComfyUI.
+# Optional (NVIDIA RTX GPUs only — install manually if you want the nvidia_rtx backend):
+#   pip install nvidia-vfx
